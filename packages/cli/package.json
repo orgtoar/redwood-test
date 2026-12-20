@@ -74,7 +74,7 @@
     "prisma": "5.11.0",
     "prompts": "2.4.2",
     "rimraf": "5.0.5",
-    "semver": "7.6.0",
+    "semver": "7.8.6",
     "string-env-interpolation": "1.0.1",
     "systeminformation": "5.22.6",
     "terminal-link": "2.1.1",
